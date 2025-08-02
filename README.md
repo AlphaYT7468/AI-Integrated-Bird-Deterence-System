@@ -35,6 +35,17 @@ After **three successful detections**, the system pauses for **5 minutes** befor
 
 ---
 
+## Wiring Diagram
+
+| Component      | Pin Number (BCM) | Function              |
+|----------------|------------------|-----------------------|
+| X Stepper Step | 17               | Step signal (X-axis)  |
+| X Stepper Dir  | 18               | Direction (X-axis)    |
+| Y Stepper Step | 20               | Step signal (Y-axis)  |
+| Y Stepper Dir  | 21               | Direction (Y-axis)    |
+| Laser Module   | 22               | Laser ON/OFF control  |
+
+
 ## Software Requirements
 - Python 3.x
 - [YOLOv5](https://github.com/ultralytics/yolov5)
@@ -45,5 +56,38 @@ After **three successful detections**, the system pauses for **5 minutes** befor
 - RPi.GPIO library
 
 ---
+
+## Installation
+
+1. **Update your Raspberry Pi packages:**
+   ```bash
+   sudo apt update && sudo apt upgrade -y
+   ```
+2. **Install system dependencies:**
+   ```bash
+   sudo apt install python3-pip python3-opencv python3-picamera2 libatlas-base-dev -y
+   sudo apt install python3-pygame
+   ```
+3. **Clone YOLOv5 repository:**
+   ```bash
+   git clone https://github.com/ultralytics/yolov5
+   cd yolov5
+   pip install -r requirements.txt
+   ```
+4. **Install additional Python libraries:**
+   ```bash
+   pip install pygame torch torchvision torchaudio RPi.GPIO
+   ```
+
+## How to Run the Code
+1. **Navigate to your project directory:**
+   ```bash
+   cd /path/to/project
+   ```
+2. **Run the python script:**
+   ```bash
+   python3 Bird_detection.py
+   ```
+
 
 
