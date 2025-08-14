@@ -4,6 +4,10 @@
 This project is an **automated bird detection and deterrence system** designed to protect crops or sensitive areas from bird intrusion.  
 It uses a **Raspberry Pi 4b **, **stepper motors**, a **laser module**, and **audio deterrent sounds** to scare away birds when detected by a **Custom trained YOLOv5 AI model** via the Raspberry Pi Camera.
 
+## 3D Modelling and Design 
+The 3d designing, modelling and simulations of this project was conducted and overseen  by a fellow colleague **Zaccheaus Afolabi** with username **Zaccheaus90**.
+The designs and files are available in the repository.
+
 At the start of the system, it commences the oscillation of the stepper  motors to scan the environment for birds. When a bird is detected with a **confidence score of 0.7 or higher**, the system:
 1. Stops oscillation of the motors.
 2. Activates a laser for a short period.
