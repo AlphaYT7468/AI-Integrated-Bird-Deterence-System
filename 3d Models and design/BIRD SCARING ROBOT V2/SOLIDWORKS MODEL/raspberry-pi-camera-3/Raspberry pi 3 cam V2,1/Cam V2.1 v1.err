@@ -1,0 +1,40 @@
+
+
+
+          SolidWorks Corporation - STEP Processor Error Log
+          ______________________________________________________
+
+                       STEP Post Processor
+                       ___________________
+
+
+STEP File Name: C:\Users\HP\Documents\Fusion 360\scara2\scara\SCARA (Edited)\raspberry-pi-camera-3\Raspberry pi 3 cam V2,1\Cam V2.1 v1.step
+
+
+
+Error: Entity type not supported.
+STEP-in did not complete successfully.
+
+Error: Entity type not supported.
+STEP-in did not complete successfully.
+#5730: Ring edge, vertex snapped onto curve
+#5731: Ring edge, vertex snapped onto curve
+#5732: Ring edge, vertex snapped onto curve
+#5733: Ring edge, vertex snapped onto curve
+#5736: Ring edge, vertex snapped onto curve
+#5737: Ring edge, vertex snapped onto curve
+#5738: Ring edge, vertex snapped onto curve
+#5739: Ring edge, vertex snapped onto curve
+#5730: Ring edge, vertex snapped onto curve
+#5731: Ring edge, vertex snapped onto curve
+#5732: Ring edge, vertex snapped onto curve
+#5733: Ring edge, vertex snapped onto curve
+#5736: Ring edge, vertex snapped onto curve
+#5737: Ring edge, vertex snapped onto curve
+#5738: Ring edge, vertex snapped onto curve
+#5739: Ring edge, vertex snapped onto curve
+WARNING: Surface problem...Trimmed surface constructor could not converge to solution.
+Surfaces successfully processed into a solid body.
+STEP-in completed.
+Error: Unable to create solid from trimmed surfaces.
+STEP-in did not complete successfully.
