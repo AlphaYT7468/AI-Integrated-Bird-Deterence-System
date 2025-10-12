@@ -8,6 +8,33 @@ It uses a **Raspberry Pi 4b **, **stepper motors**, a **laser module**, and **au
 The 3d designing, modelling and simulations of this project was conducted and overseen  by a fellow colleague **Zaccheaus Afolabi** with username **Zaccheaus90**.
 The designs and files are available in the repository.
 
+### Images
+Here are render previews of the 3D-printed bird scarer assembly and mechanism. High-resolution CAD files and STLs are available under `3d Models and design/`.
+
+![Front render](images/IMG_5957.JPG)
+_*Front view — CAD render of the assembled unit.*_
+
+![Side render](images/IMG_5976.JPG)
+_*Side view — base and vertical column details.*_
+
+### Project photos
+Below are real photos of the assembled prototype (captured during testing). These images are stored in the `images/` folder.
+
+![Photo 1 - Assembling](images/IMG_5961.JPG)
+_*Prototype front view — with base and electronics enclosure visible.*_
+
+![Photo 2 - close top](images/IMG_5968.JPG)
+_*Top/column close-up — shows vertical guide rods and upper mount.*_
+
+![Photo 3 - arm detail](images/IMG_5964.JPG)
+_*Arm and camera/laser housing detail.*_
+
+![Photo 4 - base angle](images/IMG_5962.JPG)
+_*Angled view — base, stepper mount and wiring.*_
+
+![Photo 5 - side](images/IMG_5966.JPG)
+_*Side view — final assembly in testing setup.*_
+
 At the start of the system, it commences the oscillation of the stepper  motors to scan the environment for birds. When a bird is detected with a **confidence score of 0.7 or higher**, the system:
 1. Stops oscillation of the motors.
 2. Activates a laser for a short period.
@@ -92,6 +119,8 @@ After **three successful detections**, the system pauses for **5 minutes** befor
    ```bash
    python3 Bird_detection.py
    ```
+
+
 
 
 
